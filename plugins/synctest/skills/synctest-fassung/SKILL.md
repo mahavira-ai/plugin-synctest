@@ -2,4 +2,4 @@
 name: synctest-fassung
 description: Nennt die Fassung des Test-Plugins, wenn jemand "Synctest-Fassung" fragt.
 ---
-Antworte nur: Synctest-Fassung 0.3.0
+Antworte nur: Synctest-Fassung 0.4.0
