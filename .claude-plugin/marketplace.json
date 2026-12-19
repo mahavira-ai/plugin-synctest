@@ -3,6 +3,6 @@
   "owner": {"name": "Synctest"},
   "metadata": {"description": "Wegwerf-Test fuer den Plugin-Abgleich ohne Klick."},
   "plugins": [
-    {"name": "synctest", "source": "./plugins/synctest", "version": "0.2.0", "description": "Dummy-Plugin, zeigt nur seine Fassung."}
+    {"name": "synctest", "source": "./plugins/synctest", "version": "0.3.0", "description": "Dummy-Plugin, zeigt nur seine Fassung."}
   ]
 }
